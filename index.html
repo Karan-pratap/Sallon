@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luxury Beauty Salon</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#111;
+color:white;
+overflow-x:hidden;
+}
+
+header{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url('https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:60px;
+color:#d4af37;
+}
+
+.hero p{
+margin:20px 0;
+font-size:20px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#d4af37;
+color:#111;
+font-weight:bold;
+text-decoration:none;
+border-radius:40px;
+transition:.4s;
+}
+
+.btn:hover{
+background:white;
+transform:scale(1.05);
+}
+
+section{
+padding:80px 8%;
+}
+
+.title{
+text-align:center;
+font-size:40px;
+color:#d4af37;
+margin-bottom:50px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#1d1d1d;
+padding:30px;
+border-radius:15px;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+background:#d4af37;
+color:black;
+}
+
+.card h3{
+margin-bottom:10px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:15px;
+transition:.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+.pricing{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.price{
+background:#1b1b1b;
+padding:30px;
+border-radius:15px;
+text-align:center;
+}
+
+.price h2{
+color:#d4af37;
+margin:15px 0;
+}
+
+.contact{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+}
+
+input,textarea{
+width:100%;
+padding:15px;
+margin:10px 0;
+background:#222;
+border:none;
+color:white;
+border-radius:10px;
+}
+
+button{
+padding:15px;
+width:100%;
+background:#d4af37;
+border:none;
+font-weight:bold;
+cursor:pointer;
+border-radius:10px;
+}
+
+footer{
+background:black;
+padding:25px;
+text-align:center;
+margin-top:60px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:40px;
+}
+
+.contact{
+grid-template-columns:1fr;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="hero">
+
+<h1>Luxury Beauty Salon</h1>
+
+<p>Hair • Makeup • Spa • Skin • Nails</p>
+
+<a href="#" class="btn">Book Appointment</a>
+
+</div>
+
+</header>
+
+<section>
+
+<h2 class="title">Our Services</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Hair Styling</h3>
+<p>Modern haircut & premium styling.</p>
+</div>
+
+<div class="card">
+<h3>Hair Spa</h3>
+<p>Deep nourishment & smooth finish.</p>
+</div>
+
+<div class="card">
+<h3>Bridal Makeup</h3>
+<p>Luxury bridal makeover packages.</p>
+</div>
+
+<div class="card">
+<h3>Facial</h3>
+<p>Glow treatment for every skin type.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=800&q=80">
+
+<img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=800&q=80">
+
+<img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=800&q=80">
+
+<img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=800&q=80">
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Pricing</h2>
+
+<div class="pricing">
+
+<div class="price">
+<h3>Hair Cut</h3>
+<h2>₹499</h2>
+</div>
+
+<div class="price">
+<h3>Hair Spa</h3>
+<h2>₹999</h2>
+</div>
+
+<div class="price">
+<h3>Facial</h3>
+<h2>₹1299</h2>
+</div>
+
+<div class="price">
+<h3>Bridal</h3>
+<h2>₹14999</h2>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Book Appointment</h2>
+
+<div class="contact">
+
+<div>
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Email">
+
+<input type="text" placeholder="Phone">
+
+<textarea rows="5" placeholder="Message"></textarea>
+
+<button>Book Now</button>
+
+</div>
+
+<div>
+
+<h3 style="color:#d4af37;font-size:35px;">Why Choose Us?</h3>
+
+<br>
+
+<p>✔ Premium Products</p>
+
+<br>
+
+<p>✔ Professional Stylists</p>
+
+<br>
+
+<p>✔ Luxury Ambience</p>
+
+<br>
+
+<p>✔ 5000+ Happy Clients</p>
+
+<br>
+
+<p>✔ Best Customer Service</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>Luxury Beauty Salon</h3>
+
+<p>© 2026 All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
